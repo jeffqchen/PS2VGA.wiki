@@ -9,9 +9,11 @@ It is possible to support both PS1 and PS2/3 with this dongle, if you populate t
 
 ### Sync
 
-At the maximum configuration, this dongle supports both SD and HD video modes of the PlayStation consoles by using two separate sync separator chips. It will automatically switch when the output resolution changes.
+At the highest configuration, this dongle supports both SD and HD video modes of the PlayStation consoles by using two separate sync separator chips. The dongle will automatically switch when the output resolution changes.
 
-In lesser configurations, you can choose to only have SD side of the sync separator, or even use composite video or Luma as sync, without populating the sync separator circuits.
+Supported video format starts from 240p/480i and goes up to 1080p.
+
+In lesser configurations, you can choose to only support up to 480p, or only populate SD (240p/480i) side of the sync separator, or even directly use composite video or Luma as sync, without populating the sync separator circuits at all.
 
 ### Composite Video Out
 The composite video output on the dongle is mainly for the ease of connecting a light gun. Although you can also use it as a normal composite video out, in combination with the 3.5mm audio output, to easily hook up your system to any TV.
@@ -20,4 +22,8 @@ The composite video output on the dongle is mainly for the ease of connecting a 
 
 ## Audio Signals
 
-Stereo audio is output from the 3.5mm headphone jack on the dongle, as well as from pin 12 (left) and 15 (right). VGA audio lines are properly DC-decoupled to prevent potential damage if the target device is incompatible with it. When a 3.5mm plug is inserted into the headphone jack, no audio signal will go through the VGA port, minimizing potential audio/video interference.
+Stereo audio is output from the 3.5mm headphone jack on the dongle, as well as from pin 12 (left) and 15 (right).
+
+VGA audio lines are properly DC-decoupled to prevent potential damage if the target device is incompatible with it.
+
+When a 3.5mm plug is inserted into the headphone jack, no audio signal will go through the VGA port, minimizing potential audio/video interference.
