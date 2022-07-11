@@ -22,8 +22,14 @@ The composite video output on the dongle is mainly for the ease of connecting a 
 
 ## Audio Signals
 
-Stereo audio is output from the 3.5mm headphone jack on the dongle, as well as from pin 12 (left) and 15 (right).
+Stereo audio is output from the 3.5mm headphone jack on the dongle, as well as from pin 12 (left) and 15 (right) on the VGA port.
 
 VGA audio lines are properly DC-decoupled to prevent potential damage if the target device is incompatible with it.
 
 When a 3.5mm plug is inserted into the headphone jack, no audio signal will go through the VGA port, minimizing potential audio/video interference.
+
+-----------
+
+## Ligh Gun Support
+
+As stated above, you can easily hook up the PS2 GunCon with the help of this dongle.
