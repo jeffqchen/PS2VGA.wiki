@@ -1,9 +1,11 @@
-## Video
+## Video Signals
 
 ### RGB
 This dongle outputs the RGB color signals as-is from the console. It is also possible to transmit YPbPr through this dongle.
 
 It is possible to support both PS1 and PS2/3 with this dongle, if you populate the 220uF capacitors as well as the 4PST switch. Otherwise, you can choose to not support either the PS1 or the PS2/3 and save cost on parts.
+
+<img src="../raw/main/Pics/pcb.jpg" width=800>
 
 ### Sync
 
@@ -16,6 +18,6 @@ The composite video output on the dongle is mainly for the ease of connecting a 
 
 -----------
 
-## Audio
+## Audio Signals
 
 Stereo audio is output from the 3.5mm headphone jack on the dongle, as well as from pin 12 (left) and 15 (right). VGA audio lines are properly DC-decoupled to prevent potential damage if the target device is incompatible with it. When a 3.5mm plug is inserted into the headphone jack, no audio signal will go through the VGA port, minimizing potential audio/video interference.
