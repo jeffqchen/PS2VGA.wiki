@@ -37,13 +37,13 @@ Connect this dongle directly to the gscartsw with the help of my [gscartsw2VGA](
 
 Use a VGA to BNC adapter (Use HSync for EXT Sync)
 
-## Consumer TV with YPbPr
-
-Use a VGA to BNC adapter and BNC to RCA male adapters. Only PS2/3 will work. Output must be set to YPbPr.
-
 ## Consumer TV with RGB SCART
 
 Use with my [VGAxSCART dongle](https://github.com/jeffqchen/VGAxSCART) or any other VGA to SCART adapter with CSync support. Attenuation is required.
+
+## Consumer TV with YPbPr
+
+Use a VGA to BNC adapter and BNC to RCA male adapters. Only PS2/3 will work. Output must be set to YPbPr.
 
 ## Computer Monitors with CSync And SD Support
 
