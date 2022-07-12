@@ -3,11 +3,11 @@
 ### RGB
 This dongle outputs the RGB color signals as-is from the console.
 
-** *Though it is also possible to transmit YPbPr through this dongle.**
-
 It is possible to support both PS1 and PS2/3 with a single dongle, if both the 220uF capacitors and the 4PST switch are populated. Or, you can choose to not support either the PS1 or the PS2/3 and save cost on parts.
 
 <img src="../raw/main/Pics/pcb.jpg" width=800>
+
+** *Note: it is also possible to transmit YPbPr through this dongle. All you'd need on the other end is a VGA to BNC adapter and then BNC to RCA adapters to convert it.**
 
 ### Sync
 
