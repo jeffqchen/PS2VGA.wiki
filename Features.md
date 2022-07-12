@@ -11,7 +11,7 @@ It is possible to support both PS1 and PS2/3 with a single dongle, if both the 2
 
 ### Sync
 
-At the highest configuration, this dongle supports both SD and HD video modes of the PlayStation consoles by using two separate sync separator chips. The dongle will automatically switch the circuit used when the output resolution changes.
+At the highest configuration, this dongle supports both SD and HD video modes of the PlayStation consoles by using two separate sync separator chips. The dongle will automatically switch the circuit used when the output resolution changes. The result CSync signal can be attenuated to serve 75 Ohm consumer device or kept original, depending on your choice.
 
 Supported video format starts from 240p/480i and goes up to 1080p.
 
