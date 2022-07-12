@@ -34,4 +34,4 @@ When a 3.5mm plug is inserted into the headphone jack, no audio signal will go t
 
 ## Light Gun Support
 
-As stated above, you can easily hook up the PS2 GunCon with the help of this dongle.
+As stated above, you can easily hook up the composite video plug on the PS2 GunCon to this dongle without the need for another adapter.
