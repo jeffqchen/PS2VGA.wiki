@@ -1,5 +1,7 @@
 ## Project Common Parts
 
+------
+
 ## Universal
 
 ### Common Parts
@@ -7,6 +9,8 @@
 ### Up To 1080p RGBS
 
 ### Up To 480p RGBS
+
+------
 
 ## PS2/3 Only
 
@@ -20,10 +24,12 @@
 
 ### 240p/480i RGBS
 
+------
+
 ## PS1 Only
 
 ### CSync
 
-### Luma
+### Luma As Sync
 
-### Composite
+### Composite As Sync
