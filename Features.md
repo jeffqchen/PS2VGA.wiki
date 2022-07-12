@@ -20,8 +20,6 @@ In lesser configurations, you can choose to only support up to 480p, or only pop
 ### Composite Video Out
 The composite video output on the dongle is mainly for the ease of connecting a light gun. Although you can also use it as a normal composite video out, in combination with the 3.5mm audio output, to easily hook up your system to any TV.
 
-<img src="../raw/main/Pics/lightgun.jpg" width=800>
-
 -----------
 
 ## Audio Signals
@@ -37,3 +35,5 @@ When a 3.5mm plug is inserted into the headphone jack, no audio signal will go t
 ## Light Gun Support
 
 As mentioned above, you can easily hook up the composite video plug from the PS2 GunCon to this dongle without the need for another adapter.
+
+<img src="../raw/main/Pics/lightgun.jpg" width=800>
