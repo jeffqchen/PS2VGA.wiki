@@ -1,4 +1,4 @@
-## Project Common Parts
+## Project-wide Common Parts
 
 ------
 
@@ -20,16 +20,16 @@
 
 ### Up To 480p RGBS
 
-### 240p/480i RGBS
+### 240p/480i Only RGBS
 
-### 240p/480i RGBS
+### 240p/480i Only RGBS
 
 ------
 
 ## PS1 Only
 
-### CSync
+### RGB+CSync
 
-### Luma As Sync
+### RGB, Luma As Sync
 
-### Composite As Sync
+### RGB, Composite As Sync
