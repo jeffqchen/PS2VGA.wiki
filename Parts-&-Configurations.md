@@ -1,3 +1,13 @@
+## How to choose the correct parts and configuration
+
+You need all parts from the "Project-wide Common Parts" section.
+
+Then, choose one option from the "Console" section.
+
+Then, if you choose CSync, you need the parts from the "CSync Common Parts" section, plus one option from the resolution section. Otherwise, choose an option from the "Not CSync" section.
+
+------
+
 ## Project-wide Common Parts
 
 ------
