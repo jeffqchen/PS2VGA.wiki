@@ -2,11 +2,15 @@
 
 ## Universal
 
+### Common Parts
+
 ### Up To 1080p RGBS
 
 ### Up To 480p RGBS
 
 ## PS2/3 Only
+
+### Common Parts
 
 ### Up To 1080p RGBS
 
