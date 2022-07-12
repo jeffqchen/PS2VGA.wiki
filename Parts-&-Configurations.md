@@ -2,42 +2,22 @@
 
 ------
 
-## Universal
-
-### Common Parts
-
-### Up To 1080p RGBS
-
-### Up To 480p RGBS
-
-### 240p/480i Only RGBS
-
-### 240p/480i Only RGB, Luma As Sync
-
-### 240p/480i Only RGB, Composite As Sync
+## Console
+### Universal
+### PS1
+### PS2/3
 
 ------
 
-## PS2/3 Only
+## CSync / Not CSync
 
-### Common Parts
+### CSync Common Parts
+#### Up To 1080p
+#### Up To 480p
+#### 240p/480i Only
 
-### Up To 1080p RGBS
-
-### Up To 480p RGBS
-
-### 240p/480i Only RGBS
-
-### 240p/480i Only RGB, Luma As Sync
-
-### 240p/480i Only RGB, Composite As Sync
+### Not CSync
+#### Luma
+#### CVBS
 
 ------
-
-## PS1 Only
-
-### RGB+CSync
-
-### RGB, Luma As Sync
-
-### RGB, Composite As Sync
