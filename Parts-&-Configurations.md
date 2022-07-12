@@ -9,7 +9,7 @@
 
 ------
 
-## CSync / Not CSync
+## Sync
 
 ### CSync Common Parts
 #### Up To 1080p
