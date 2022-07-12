@@ -7,9 +7,7 @@ It is possible to support both PS1 and PS2/3 with a single dongle, if both the 2
 
 <img src="../raw/main/Pics/pcb.jpg" width=800>
 
-** *Note: it is also possible to transmit YPbPr through this dongle. All you'd need on the other end is a VGA to BNC adapter and then BNC to RCA adapters to convert it.**
-
-### Sync
+### Sync (CSync/Luma/CVBS)
 
 At the highest configuration, this dongle supports both SD and HD video modes of the PlayStation consoles by using two separate sync separator chips. The dongle will automatically switch the circuit used when the output resolution changes. The result CSync signal can be attenuated to serve 75 Ohm consumer device or kept original, depending on your choice.
 
@@ -19,6 +17,10 @@ In lesser configurations, you can choose to only support up to 480p, or only pop
 
 ### Composite Video Out
 The composite video output on the dongle is mainly for the ease of connecting a light gun. Although you can also use it as a normal composite video out, in combination with the 3.5mm audio output, to easily hook up your system to any TV.
+
+### YPbPr
+
+It is also possible to transmit YPbPr through this dongle from your PS2/3. All you'd need on the other end is a VGA to BNC adapter and then BNC to RCA adapters to convert it.**
 
 -----------
 
