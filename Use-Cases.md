@@ -33,7 +33,7 @@ You can then hook up CRT PC monitors that require RGBHV and don't support SD res
 
 Connect this dongle directly to the gscartsw with the help of my [gscartsw2VGA](https://github.com/jeffqchen/gscartsw2VGA)
 
-## Professional Monitors (RGBS)
+## Professional Monitor (RGBS)
 
 Use a VGA to BNC adapter (Use HSync for EXT Sync)
 
