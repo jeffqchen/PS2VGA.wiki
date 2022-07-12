@@ -1,3 +1,6 @@
+*PS2/3 video mode must be set to RGB unless stated otherwise.*
+
+
 ## RetroTINK 5X Pro (RGBS + Audio)
 
 Connect this dongle to the RetroTINK 5X Pro with the help of my [RetroTINK 5X Pro VGA Dock](https://github.com/jeffqchen/RetroTINK-5X-SCART-Dock/tree/main/VGA_Dock).
@@ -33,6 +36,14 @@ Connect this dongle directly to the gscartsw with the help of my [gscartsw2VGA](
 ## Professional Monitors (RGBS)
 
 Use a VGA to BNC adapter (Use HSync for EXT Sync)
+
+## Consumer TV with YPbPr
+
+Use a VGA to BNC adapter and BNC to RCA male adapters. Only PS2/3 will work. Output must be set to YPbPr.
+
+## Consumer TV with RGB SCART
+
+Use with my [VGAxSCART dongle](https://github.com/jeffqchen/VGAxSCART) or any other VGA to SCART adapter with CSync support. Attenuation is required.
 
 ## Computer Monitors with CSync And SD Support
 
