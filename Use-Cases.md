@@ -3,7 +3,7 @@
 
 ## RetroTINK 5X Pro (RGBS + Audio)
 
-Connect this dongle to the RetroTINK 5X Pro with the help of my [RetroTINK 5X Pro VGA Dock](https://github.com/jeffqchen/RetroTINK-5X-SCART-Dock/tree/main/VGA_Dock).
+Connect this dongle to the RetroTINK 5X Pro with the help of my [RetroTINK 5X Pro VGA Dock](https://github.com/jeffqchen/RetroTINK-5X-SCART-Dock/tree/main/VGA_Dock), or any VGA to SCART adapter that supports CSync.
 
 Choose the RGB-SCART input from the menu and enjoy up to 1080i resolution.
 
