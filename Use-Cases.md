@@ -17,7 +17,7 @@ Choose AV3 RGBS and enjoy up to 1080p resolution.
 
 Connect this dongle directly to the GBS-Control's VGA input.
 
-You can then hook up CRT PC monitors that require support RGBHV and don't support SD resolutions.
+You can then hook up CRT PC monitors that require RGBHV and don't support SD resolutions.
 
 ## Extron Matrix Switcher (RGBS/YPbPr + Audio)
 
