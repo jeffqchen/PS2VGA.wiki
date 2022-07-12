@@ -23,7 +23,7 @@ You can then hook up CRT PC monitors that require support RGBHV and don't suppor
   - Use [MVX Audio Separator & Combiner](https://github.com/jeffqchen/MVX-Audio-Separator-Combiner) for audio integration
 
 - Extron CrossPoint Matrix Switcher 
-  - Use a VGA to BNC adapter
+  - Use a VGA to BNC adapter (CSync to HSync)
   - Use [Extron Audio 3.5mm Adapter](https://github.com/jeffqchen/Extron-Audio-3.5mm-Adapter) for audio
 
 ## gscartsw (RGBS/YPbPr + Audio)
@@ -32,4 +32,4 @@ Connect this dongle directly to the gscartsw with the help of my [gscartsw2VGA](
 
 ## Professional Monitors (RGBS)
 
-Use a VGA to BNC adapter.
+Use a VGA to BNC adapter (CSync to HSync)
