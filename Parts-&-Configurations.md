@@ -68,7 +68,7 @@ Shell:
 
 ------
 
-## Sync (Pick One)
+## Sync (CSync OR Non-CSync)
 
 ### CSync
 <details><summary> </summary>
@@ -131,7 +131,7 @@ Close Jumper:
 </details>
 
 
-### Not CSync (240p/480i Only)
+### Non-CSync (240p/480i Only)
 
 <details><summary> </summary>
 
