@@ -74,11 +74,11 @@ Shell:
 <details><summary> </summary>
 
 #### Common Parts (for supporting 240p/480i)
-- U1
+- U1: LM1881M / 8-SOIC
 - C9: 510pF / 6.3V
 - C11 / C12 / C13: 0.1uF / 6.3V
-- R4
-- R5
+- R4: 620 Ohm
+- R5: 680K Ohm
 
 Attenuation Resistor
 - R6
@@ -88,13 +88,13 @@ Attenuation Resistor
 #### Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
-- U2
-- U3
+- U2: ISL59885ISZ / 8-SOIC
+- U3: SN74LVC1G3157DBVR / SOT-23-6
 - C4 / C6 / C8 / C10: 0.1uF / 6.3V
 - C5: 100pF / 6.3V
 - C7: 56nF / 6.3V
-- R1
-- R2
+- R1: 100 Ohm
+- R2: 10K Ohm
 - R3: N/A
 
 Close Jumper:
@@ -106,12 +106,12 @@ Close Jumper:
 #### Up To 480p (PS2/3 Only)
 <details><summary> </summary>
 
-- U2
-- U3
+- U2: LM1881M / 8-SOIC
+- U3: SN74LVC1G3157DBVR / SOT-23-6
 - C4 / C6 / C7 / C8 / C10: 0.1uF / 6.3V
 - C5: 100pF / 6.3V
-- R1
-- R2
+- R1: 100 Ohm
+- R2: 10K Ohm
 - R3: 680K Ohm
 
 Close Jumper:
@@ -135,8 +135,6 @@ Close Jumper:
 
 <details><summary> </summary>
 
-<code>
-
 #### Luma
 
 <details><summary> </summary>
@@ -150,7 +148,5 @@ Close Jumper:
 </details>
 
 </details>
-
-</code>
 
 ------
