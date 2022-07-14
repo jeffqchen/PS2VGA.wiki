@@ -26,4 +26,4 @@ The PS2 Slim 2 does not need a height adapter.
 
 This ring is for the PS2 family of consoles when stood up vertically.
 
-<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/vertical_adapter.jpg" width=300>
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/vertical_adapter.jpg" width=600>
