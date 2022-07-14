@@ -8,7 +8,7 @@ The shells need support (in light blue color) in a few spots plus all the screw 
 
 ## Adapters
 
-I have designed an arsenal of adapters to prevent the dongle from going crooked under the stress of the cable.
+I have designed an arsenal of adapters to keep the dongle from sagging under the stress from the cable.
 
 <img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/height_adapters.jpg" width=600>
 
