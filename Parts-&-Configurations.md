@@ -40,6 +40,9 @@ Shell:
 
 - 3D Printed shell "Shell 1"
 
+- [2x]M2x20 screw and hex nut - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Parts/M2%20M3%20Hex%20Screw%20%26%20Nut/info.md)
+
+
 ------
 
 ## Console (Pick One)
