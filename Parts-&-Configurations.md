@@ -26,9 +26,9 @@ On Main PCB:
 
 On Plug PCB:
 
-- P1: PlayStation AV Multi Plug, Male
+- P1: PlayStation AV Multi Plug, Male - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/PlayStation%20AV%20Multi%20Plug/info.md)
 
-- P2: RCA Jack, Female
+- P2: RCA Jack, Female - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/RCA%20Jack/info.md)
 
 - P3 is solder to P1 on the main PCB
 
@@ -47,7 +47,7 @@ Shell:
 ### Universal with console switching
 <details><summary> </summary>
 
-- SW1: Grayhill Inc. 78H01T
+- SW1: 78H01T 4PST Switch- [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/78H01T%204PST%20Switch/info.md)
 - C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 &nbsp;
 </details>
@@ -74,7 +74,7 @@ Shell:
 <details><summary> </summary>
 
 #### Common Parts (for supporting 240p/480i)
-- U1: LM1881M / 8-SOIC
+- U1: LM1881M Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/LM1881M%20Sync%20Separator/info.md)
 - C9: 510pF / 6.3V
 - C11 / C12 / C13: 0.1uF / 6.3V
 - R4: 620 Ohm
@@ -88,8 +88,8 @@ Attenuation Resistor
 #### Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
-- U2: ISL59885ISZ / 8-SOIC
-- U3: SN74LVC1G3157DBVR / SOT-23-6
+- U2: ISL59885ISZ HD Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/ISL59885ISZ%20HD%20Sync%20Separator/info.md)
+- U3: SN74LVC1G3157DBVR SPDT Switch / SOT-23-6 - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/SN74LVC1G3157DBVR%20SPDT%20Switch/info.md)
 - C4 / C6 / C8 / C10: 0.1uF / 6.3V
 - C5: 100pF / 6.3V
 - C7: 56nF / 6.3V
@@ -106,8 +106,8 @@ Close Jumper:
 #### Up To 480p (PS2/3 Only)
 <details><summary> </summary>
 
-- U2: LM1881M / 8-SOIC
-- U3: SN74LVC1G3157DBVR / SOT-23-6
+- U2: LM1881M Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/LM1881M%20Sync%20Separator/info.md)
+- U3: SN74LVC1G3157DBVR SPDT Switch / SOT-23-6 - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/SN74LVC1G3157DBVR%20SPDT%20Switch/info.md)
 - C4 / C6 / C7 / C8 / C10: 0.1uF / 6.3V
 - C5: 100pF / 6.3V
 - R1: 100 Ohm
