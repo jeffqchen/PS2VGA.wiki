@@ -57,6 +57,10 @@ Shell:
 
 - SW1: N/A
 - C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
+
+Shell:
+
+- 3D Printed shell "Shell 2 PS1"
 </details>
 
 ### PS2/3 Only
@@ -64,6 +68,10 @@ Shell:
 
 - SW1: N/A
 - C1/C2/C3: Short with solder or jumper wire
+
+Shell:
+
+- 3D Printed shell "Shell 2 PS2&3"
 </details>
 
 ------
@@ -85,7 +93,9 @@ Attenuation Resistor
   - 1K Ohm for 75 Ohm devices (Recommended)
   - 0 Ohm for TTL level devices
 
-#### Up To 1080p (PS2/3 Only)
+Then choose one from option a, b or c:
+
+#### a) Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
 - U2: ISL59885ISZ HD Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/ISL59885ISZ%20HD%20Sync%20Separator/info.md)
@@ -103,7 +113,7 @@ Close Jumper:
 
 </details>
 
-#### Up To 480p (PS2/3 Only)
+#### b) Up To 480p (PS2/3 Only)
 <details><summary> </summary>
 
 - U2: LM1881M Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/LM1881M%20Sync%20Separator/info.md)
@@ -120,7 +130,7 @@ Close Jumper:
 
 </details>
 
-#### 240p/480i Only (PS2/3 Only)
+#### c) 240p/480i Only (PS2/3 Only)
 <details><summary> </summary>
 
 Close Jumper:
@@ -130,21 +140,28 @@ Close Jumper:
 
 </details>
 
+------
 
 ### Non-CSync (240p/480i Only)
 
 <details><summary> </summary>
 
+No need to populate any extra SMD components.
+
 #### Luma
 
 <details><summary> </summary>
 
+Close Jumper:
+- Luma
 </details>
 
-#### CVBS
+#### CVBS (Component Video)
 
 <details><summary> </summary>
 
+Close Jumper:
+- CVBS
 </details>
 
 </details>
