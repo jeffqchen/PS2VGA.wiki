@@ -1,5 +1,9 @@
 Print all models in their original orientation without rotation.
 
+The shells need support. Remember to remove the support material so you won't run into issues during installation.
+
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/3dprinting.jpg" width=600>
+
 ------
 
 ## Adapters
