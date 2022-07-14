@@ -1,6 +1,6 @@
 Print all models in their original orientation without rotation.
 
-The shells need support. Remember to remove the support material so you won't run into issues during installation.
+The shells need support in a few spots plus all the screw holes. Remember to remove the support material so you won't run into issues during installation.
 
 <img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/3dprinting.jpg" width=600>
 
