@@ -20,8 +20,10 @@ Height adapters for PS1, PSOne (with or without LCD screen attached), original P
 
 The PS2 Slim 2 does not need a height adapter.
 
-<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ps2_slim2.jpg" width=300>
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ps2_slim2_r.jpg" width=300><img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ps2_slim2_l.jpg" width=300>
 
 ### Vertical Support Ring
 
 This ring is for the PS2 family of consoles when stood up vertically.
+
+src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/vertical_adapter.jpg" width=300>
