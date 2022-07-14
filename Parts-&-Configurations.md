@@ -8,6 +8,10 @@ Then, from the "Sync" section - if you choose CSync, you need the parts from the
 
 ------
 
+Note: All SMD resistor/capacitors are in 0603 imperial size unless stated otherwise.
+
+------
+
 ## Project-wide Common Parts
 
 - PS2VGA PCB
@@ -28,38 +32,40 @@ On Plug PCB:
 
 - P2: RCA Jack, Female
 
+- C14/C15: 10uF / 0603 Imperial Size
+
 Shell:
 
 - 3D Printed shell "Shell 1"
 
 ------
 
-## Console
+## Console (Pick One)
 
 ### Universal
 <details>
 <summary> </summary>
 - SW1
-- 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
+- C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS1
 <details>
 <summary> </summary>
 - SW1: Do NOT populate
-- 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
+- C1/C2/C3: 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS2/3
 <details>
 <summary> </summary>
 - SW1: Do NOT populate
-- 
+- C1/C2/C3: Short with solder or jumper wire
 </details>
 
 ------
 
-## Sync
+## Sync (Pick One)
 
 ### CSync - Common Parts
 <details>
