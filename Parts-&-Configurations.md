@@ -47,6 +47,8 @@ Shell:
 ### Universal with console switching
 <details><summary> </summary>
 
+Components: 
+
 - SW1: 78H01T 4PST Switch - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/78H01T%204PST%20Switch/info.md)
 - C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 
@@ -58,6 +60,8 @@ Shell:
 ### PS1 Only
 <details><summary> </summary>
 
+Components:
+
 - SW1: N/A
 - C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 
@@ -68,6 +72,8 @@ Shell:
 
 ### PS2/3 Only
 <details><summary> </summary>
+
+Components:
 
 - SW1: N/A
 - C1/C2/C3: Short with solder or jumper wire
@@ -85,14 +91,15 @@ Shell:
 <details><summary> </summary>
 
 #### Common Parts (for supporting 240p/480i)
+
+Components:
+
 - U1: LM1881M Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/LM1881M%20Sync%20Separator/info.md)
 - C9: 510pF / 6.3V
 - C11 / C12 / C13: 0.1uF / 6.3V
 - R4: 620 Ohm
 - R5: 680K Ohm
-
-Attenuation Resistor
-- R6
+- R6 (Attenuation Resistor)
   - 1K Ohm for 75 Ohm devices (Recommended)
   - 0 Ohm for TTL level devices
 
@@ -100,6 +107,8 @@ Then choose one from option a, b or c:
 
 #### a) Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
+
+Components:
 
 - U2: ISL59885ISZ HD Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/ISL59885ISZ%20HD%20Sync%20Separator/info.md)
 - U3: SN74LVC1G3157DBVR SPDT Switch / SOT-23-6 - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/SN74LVC1G3157DBVR%20SPDT%20Switch/info.md)
@@ -118,6 +127,8 @@ Close Jumper:
 
 #### b) Up To 480p (PS2/3 Only)
 <details><summary> </summary>
+
+Components:
 
 - U2: LM1881M Sync Separator / 8-SOIC - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/LM1881M%20Sync%20Separator/info.md)
 - U3: SN74LVC1G3157DBVR SPDT Switch / SOT-23-6 - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/SN74LVC1G3157DBVR%20SPDT%20Switch/info.md)
