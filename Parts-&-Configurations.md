@@ -42,7 +42,7 @@ Shell:
 
 ## Console (Pick One)
 
-### Universal
+### Universal with console switching
 <details><summary> </summary>
 
 - SW1
@@ -50,14 +50,14 @@ Shell:
 &nbsp;
 </details>
 
-### PS1
+### PS1 Only
 <details><summary> </summary>
 
 - SW1: Do NOT populate
 - C1/C2/C3: 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
-### PS2/3
+### PS2/3 Only
 <details><summary> </summary>
 
 - SW1: Do NOT populate
@@ -68,24 +68,41 @@ Shell:
 
 ## Sync (Pick One)
 
-### CSync - Common Parts
+### CSync
 <details><summary> </summary>
 
-</details>
+#### Common Parts
 
 #### Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
+111
 </details>
 
 #### Up To 480p (PS2/3 Only)
 <details><summary> </summary>
 
+111
 </details>
+
+#### 240p/480i Only (PS2/3 Only)
+<details><summary> </summary>
+
+111
+</details>
+
+
+</details>
+
 
 ### Not CSync (240p/480i Only)
 
+<details><summary> </summary>
+
+<code>
+
 #### Luma
+
 <details><summary> </summary>
 
 </details>
@@ -95,5 +112,9 @@ Shell:
 <details><summary> </summary>
 
 </details>
+
+</details>
+
+</code>
 
 ------
