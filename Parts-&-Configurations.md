@@ -28,11 +28,13 @@ On Plug PCB:
 
 - P1: PlayStation AV Multi Plug, Male
 
-- J1: 3.5mm Headphone Jack, Vertical - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/3.5mm%20Audio%20Jack/Vertical%205-Pin%20PCB/info.md)
-
 - P2: RCA Jack, Female
 
-- C14/C15: 10uF / 0603 Imperial Size
+- P3 is solder to P1 on the main PCB
+
+- J1: 3.5mm Headphone Jack, Vertical - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/3.5mm%20Audio%20Jack/Vertical%205-Pin%20PCB/info.md)
+
+- C14/C15: 10uF / 6.3V / 0603 Imperial Size
 
 Shell:
 
@@ -71,26 +73,63 @@ Shell:
 ### CSync
 <details><summary> </summary>
 
-#### Common Parts
+#### Common Parts (for supporting 240p/480i)
+U1
+C9
+C11
+C12
+C13
+R4
+R5
+R6
 
 #### Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
-111
+U2
+U3
+C4
+C5
+C6
+C7
+C10
+R1
+R2
+R3
+
+Close Jumper:
+- CSync
+- Switched
+
 </details>
 
 #### Up To 480p (PS2/3 Only)
 <details><summary> </summary>
 
-111
+U2
+U3
+C4
+C5
+C6
+C7
+C10
+R1
+R2
+R3
+
+Close Jumper:
+- CSync
+- Switched
+
 </details>
 
 #### 240p/480i Only (PS2/3 Only)
 <details><summary> </summary>
 
-111
+Close Jumper:
+- CSync
+- Switched
 </details>
-
 
 </details>
 
