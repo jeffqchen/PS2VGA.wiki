@@ -10,6 +10,28 @@ Then, from the "Sync" section - if you choose CSync, you need the parts from the
 
 ## Project-wide Common Parts
 
+- PS2VGA PCB
+  - [Main PCB](https://oshpark.com/shared_projects/YFPxYd5C)
+  - [Plug PCB](https://oshpark.com/shared_projects/PWN3pD6V)
+
+On Main PCB:
+
+- P2: VGA Port Slim, Female - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/HD15/Slim/Female%20PCB/info.md)
+
+- P1: 2.54mm-Pitched Pin Header, Right Angle  - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/Pin%20Header/2.54mm%20Pitch/Male%20Right-Angle/info.md)
+
+On Plug PCB:
+
+- P1: PlayStation AV Multi Plug, Male
+
+- J1: 3.5mm Headphone Jack, Vertical - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/3.5mm%20Audio%20Jack/Vertical%205-Pin%20PCB/info.md)
+
+- P2: RCA Jack, Female
+
+Shell:
+
+- 3D Printed shell "Shell 1"
+
 ------
 
 ## Console
@@ -17,16 +39,22 @@ Then, from the "Sync" section - if you choose CSync, you need the parts from the
 ### Universal
 <details>
 <summary> </summary>
+- SW1
+- 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS1
 <details>
 <summary> </summary>
+- SW1: Do NOT populate
+- 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS2/3
 <details>
 <summary> </summary>
+- SW1: Do NOT populate
+- 
 </details>
 
 ------
