@@ -8,7 +8,7 @@ Then, from the "Sync" section - if you choose CSync, you need the parts from the
 
 ------
 
-Note: All SMD resistor/capacitors are in 0603 imperial size unless stated otherwise.
+**Note: All SMD resistor/capacitors are in 0603 imperial size unless stated otherwise.**
 
 ------
 
