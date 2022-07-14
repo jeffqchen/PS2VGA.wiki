@@ -74,28 +74,28 @@ Shell:
 <details><summary> </summary>
 
 #### Common Parts (for supporting 240p/480i)
-U1
-C9
-C11
-C12
-C13
-R4
-R5
-R6
+- U1
+- C9
+- C11
+- C12
+- C13
+- R4
+- R5
+- R6
 
 #### Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
-U2
-U3
-C4
-C5
-C6
-C7
-C10
-R1
-R2
-R3
+- U2
+- U3
+- C4
+- C5
+- C6
+- C7
+- C10
+- R1
+- R2
+- R3
 
 Close Jumper:
 - CSync
@@ -106,16 +106,16 @@ Close Jumper:
 #### Up To 480p (PS2/3 Only)
 <details><summary> </summary>
 
-U2
-U3
-C4
-C5
-C6
-C7
-C10
-R1
-R2
-R3
+- U2
+- U3
+- C4
+- C5
+- C6
+- C7
+- C10
+- R1
+- R2
+- R3
 
 Close Jumper:
 - CSync
