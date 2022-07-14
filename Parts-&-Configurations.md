@@ -43,22 +43,19 @@ Shell:
 ## Console (Pick One)
 
 ### Universal
-<details>
-<summary> </summary>
+&nbsp;<details><summary> </summary>
 - SW1
-- C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
+- C1/C2/C3: 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS1
-<details>
-<summary> </summary>
+&nbsp;<details><summary> </summary>
 - SW1: Do NOT populate
 - C1/C2/C3: 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS2/3
-<details>
-<summary> </summary>
+&nbsp;<details><summary> </summary>
 - SW1: Do NOT populate
 - C1/C2/C3: Short with solder or jumper wire
 </details>
@@ -68,18 +65,15 @@ Shell:
 ## Sync (Pick One)
 
 ### CSync - Common Parts
-<details>
-<summary> </summary>
+&nbsp;<details><summary> </summary>
 </details>
 
 #### Up To 1080p (PS2/3 Only)
-<details>
-<summary> </summary>
+&nbsp;<details><summary> </summary>
 </details>
 
 #### Up To 480p (PS2/3 Only)
-<details>
-<summary> </summary>
+<details><summary> </summary>
 </details>
 
 ### Not CSync (240p/480i Only)
