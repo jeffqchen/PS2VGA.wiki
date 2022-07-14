@@ -6,13 +6,20 @@ Print all models in their original orientation without rotation.
 
 I have designed an arsenal of adapters to prevent the dongle from going crooked under the stress of the cable.
 
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/height_adapters.jpg" width=600>
+
 They are designed to be snap-fit, so don't worry when you have to push it into place.
 
 ### Height Adapters (for Horizontal Console Placement)
 
 Height adapters for PS1, PSOne (with or without LCD screen attached), original PS2 and PS2 Slim 1 are available.
 
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_ps1.jpg" width=300><img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_psone.jpg" width=300><img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_ps2_r.jpg" width=300>
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_ps2_l.jpg" width=300><img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_ps2_slim1_r.jpg" width=300><img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_ps2_slim1_l.jpg" width=300>
+
 The PS2 Slim 2 does not need a height adapter.
+
+<img src="https://github.com/jeffqchen/PS2VGA/raw/main/Pics/ha_ps2_slim2.jpg" width=300>
 
 ### Vertical Support Ring
 
