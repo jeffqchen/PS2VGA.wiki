@@ -34,7 +34,7 @@ On Plug PCB:
 
 - J1: 3.5mm Headphone Jack, Vertical - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/3.5mm%20Audio%20Jack/Vertical%205-Pin%20PCB/info.md)
 
-- C14/C15: 10uF / 6.3V / 0603 Imperial Size
+- C14/C15: 10uF / 6.3V
 
 Shell:
 
@@ -48,21 +48,21 @@ Shell:
 <details><summary> </summary>
 
 - SW1
-- C1/C2/C3: 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
+- C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 &nbsp;
 </details>
 
 ### PS1 Only
 <details><summary> </summary>
 
-- SW1: Do NOT populate
-- C1/C2/C3: 220uF / 6.3V / Imperial 1206 Size - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
+- SW1: N/A
+- C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 </details>
 
 ### PS2/3 Only
 <details><summary> </summary>
 
-- SW1: Do NOT populate
+- SW1: N/A
 - C1/C2/C3: Short with solder or jumper wire
 </details>
 
@@ -75,27 +75,27 @@ Shell:
 
 #### Common Parts (for supporting 240p/480i)
 - U1
-- C9
-- C11
-- C12
-- C13
+- C9: 510pF / 6.3V
+- C11 / C12 / C13: 0.1uF / 6.3V
 - R4
 - R5
+
+Attenuation Resistor
 - R6
+  - 1K Ohm for 75 Ohm devices (Recommended)
+  - 0 Ohm for TTL level devices
 
 #### Up To 1080p (PS2/3 Only)
 <details><summary> </summary>
 
 - U2
 - U3
-- C4
-- C5
-- C6
-- C7
-- C10
+- C4 / C6 / C8 / C10: 0.1uF / 6.3V
+- C5: 100pF / 6.3V
+- C7: 56nF / 6.3V
 - R1
 - R2
-- R3
+- R3: N/A
 
 Close Jumper:
 - CSync
@@ -108,14 +108,11 @@ Close Jumper:
 
 - U2
 - U3
-- C4
-- C5
-- C6
-- C7
-- C10
+- C4 / C6 / C7 / C8 / C10: 0.1uF / 6.3V
+- C5: 100pF / 6.3V
 - R1
 - R2
-- R3
+- R3: 680K Ohm
 
 Close Jumper:
 - CSync
