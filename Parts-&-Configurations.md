@@ -128,7 +128,7 @@ Close Jumper:
 
 Close Jumper:
 - CSync
-- Switched
+- SD Only
 </details>
 
 </details>
