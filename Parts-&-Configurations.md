@@ -47,7 +47,7 @@ Shell:
 ### Universal with console switching
 <details><summary> </summary>
 
-- SW1: 78H01T 4PST Switch- [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/78H01T%204PST%20Switch/info.md)
+- SW1: 78H01T 4PST Switch - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Switches/78H01T%204PST%20Switch/info.md)
 - C1/C2/C3: 220uF / 6.3V / **Imperial 1206 Size** - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Components/220uF%20SMD%20Cap/info.md)
 &nbsp;
 </details>
