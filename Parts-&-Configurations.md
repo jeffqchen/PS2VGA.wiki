@@ -30,7 +30,7 @@ On Plug PCB:
 
 - P2: RCA Jack, Female - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/RCA%20Jack/info.md)
 
-- P3 is solder to P1 on the main PCB
+- P3 is soldered to P1 on the main PCB
 
 - J1: 3.5mm Headphone Jack, Vertical - [Link](https://github.com/jeffqchen/JeffParts/blob/main/Connectors/3.5mm%20Audio%20Jack/Vertical%205-Pin%20PCB/info.md)
 
@@ -147,7 +147,7 @@ Close Jumper:
 
 </details>
 
-#### c) 240p/480i Only (PS2/3 Only)
+#### c) 240p/480i Only
 <details><summary> </summary>
 
 Close Jumper:
